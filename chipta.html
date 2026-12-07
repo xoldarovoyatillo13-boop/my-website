@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Onlayn chipta sotib olish</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="tepa-menyu">
+        <a href="index.html">← Bosh sahifa</a>
+        <a href="eksponatlar.html">Eksponatlar</a>
+        <a href="tadbirlar.html">Tadbirlar</a>
+        <a href="haqida.html">Muzey haqida</a>
+    </header>
+
+    <main class="bolim">
+        <h2>Onlayn chipta sotib olish</h2>
+        <form class="forma" onsubmit="alert('Chiptangiz muvaffaqiyatli bron qilindi!'); return false;">
+            <input type="text" placeholder="Ismingiz" required>
+            <input type="date" required>
+            <select>
+                <option>Kattalar — 30 000 so‘m</option>
+                <option>Talaba va o‘quvchilar — 15 000 so‘m</option>
+                <option>Xorijiy mehmonlar — 80 000 so‘m</option>
+            </select>
+            <button type="submit">Chipta olish</button>
+        </form>
+    </main>
+
+</body>
+</html>
