@@ -1,11 +1,11 @@
-# Mehmonxona xizmatlari va xonalarni bron qilish web-sayti
+# San'at va tarix muzeyining web saxifasi
 
 **Fan:** Web dasturlashga kirish  
-**Mavzu №25:** Mehmonxona xizmatlari va xonalarni bron qilish web-saytini ishlab chiqish  
-**Talaba:** Mirzakarimov Muslimbek Davronbek o'g'li (KI_25-05)
+**Mavzu:** San'at va tarix muzeyining web saxifasi
+**Talaba:** Xoldarov Oyatillo Sherzodbek o'g'li (KI_25-05)
 
 ## Loyiha imkoniyatlari
-- Xonalarni toifalar (`Standart`, `Lyuks`, `VIP`) bo'yicha saralash
-- Mehmonxona xizmatlari katalogi
-- Kirish va chiqish sanalariga qarab umumiy narxni avtomatik hisoblash
-- Onlayn bron qilish va tasdiqlash raqamini shakllantirish
+- Muzey bilan qisqacha tanishish
+- Chipta narxlarini ko'rish
+- Yangi eksponatlar haqida ma'lumot
+- Bo'lib o'tadigan tadbirlar ro'yxati
